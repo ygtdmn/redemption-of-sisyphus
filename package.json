@@ -2,16 +2,14 @@
   "name": "redemption-of-sisyphus",
   "version": "1.0.0",
   "dependencies": {
-    "@ensdomains/ens-contracts": "^1.2.2",
     "@manifoldxyz/creator-core-solidity": "^3.0.0",
-    "@openzeppelin/contracts": "^4.8.1",
-    "@openzeppelin/contracts-upgradeable": "^4.8.1",
-    "ethfs": "holic/ethfs",
+    "@openzeppelin/contracts": "^4.9.6",
+    "@openzeppelin/contracts-upgradeable": "^4.9.6",
     "solady": "^0.0.254"
   },
   "devDependencies": {
     "forge-std": "github:foundry-rs/forge-std#v1.8.1",
-    "prettier": "^3.0.0",
+    "prettier": "^3.10.3",
     "solhint": "^3.6.2"
   },
   "private": true,
@@ -25,5 +23,11 @@
     "test": "forge test",
     "test:coverage": "forge coverage",
     "test:coverage:report": "forge coverage --report lcov && genhtml lcov.info --branch-coverage --output-dir coverage"
+  },
+  "overrides": {
+    "@openzeppelin/test-helpers": "file:./stubs/empty",
+    "truffle-contract-size": "file:./stubs/empty",
+    "@openzeppelin/contracts": "4.9.6",
+    "@openzeppelin/contracts-upgradeable": "4.9.6"
   }
 }
